@@ -1,0 +1,489 @@
+
+
+body{
+    background-color: #000000e6;
+    color:white;
+}
+h1{
+    margin-top: 14px;
+}
+span{
+    padding-top: 0px;
+    margin-left: 4%;
+    font-family: sans-serif;
+    background: linear-gradient(to right,#6cff52,#3ec5ff);
+    /*inorder to reflect this gradient shade in the text "Akshara" following syntax is needed*/
+    background-clip: text;
+    color: transparent;
+}
+.nav_bar{
+    width: 100%;
+    height: 88px;
+    background-color: rgba(15,15,15,0.8);
+    color: red;
+    /*border: 2px solid white;*/
+    display: flex;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    /*place the nav-bar 100px up and make it invisible*/
+    transform: translateY(-100px);
+    opacity: 0;
+    transition: 2s ease;
+}
+.show_nav_bar{
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.Navigation_Menu{
+    height: 38px;
+    width: auto;
+    /*border: 2px solid yellow;*/
+    display: flex;
+    gap: 50px;
+    margin-top: 24px;
+    margin-bottom: 0px;
+    margin-left: 23%;
+    font-size: 21px;
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+a{
+    color: #eceaea;
+    text-underline-offset: none;
+}
+.contact_btn{
+    height: 38px;
+    width: 139px;
+    border: 2px solid white;
+    margin-left: 24%;
+    margin-top: 22px;
+    background: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 11px;
+}
+
+/*personal information*/
+.personal_info_cont{
+    height: auto;
+    width: 700px;
+    /*border: 2px solid yellow;*/
+    margin: auto;
+    margin-top: 185px;
+}
+
+.image{
+    /*border: 2px solid red;*/
+    border-radius: 50%;
+    height: 400px;
+    width: 400px;
+    background-image: url(my_img.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: auto;
+    margin-top: 60px;
+
+    /*place the image 100px down and make it invisible*/
+    transform: translateY(100px);
+    opacity: 0;
+    transition: 2s ease;
+}
+.show_profile_img{
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.hello_txt{
+    font-family: sans-serif;
+    background: linear-gradient(to right,#6cff52,#3ec5ff);
+    /*inorder to reflect this gradient shade in the text "Akshara" following syntax is needed*/
+    background-clip: text;
+    color: transparent;
+    font-size: 56px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+.description{
+    height: auto;
+    width: auto;
+    /*border: 2px solid red;*/
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+}
+.sent1{
+    font-size: 27px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.small_desc{
+    color: #ccc7c7;
+    font-size: 19px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+.btns_cont{
+    height: auto;
+    width: auto;
+    /*border: 2px solid red;*/
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    gap: 17px;
+    justify-content: center;
+}
+.hire_btn{
+    height: 38px;
+    width: 126px;
+    border: 2px solid white;
+    background: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+.contac_b{
+    height: 38px;
+    width: 126px;
+    border: 2px solid white;
+    background-color: white;
+    color: black;
+    font-family: sans-serif;
+    font-size: 20px;
+    border-radius: 5px;
+}
+
+/*About Section*/
+.About_container{
+    height: 700px;
+    width: 91%;
+    /*border: 2px solid orange;*/
+    margin: auto;
+    margin-top: 115px;
+    
+}
+.details_box{
+    height: 600px;
+    width: 84%;
+    /*border: 2px solid red;*/
+    margin:auto;
+}
+
+.about_title{
+   font-family: sans-serif;
+   background: linear-gradient(to right,#6cff52,#3ec5ff);
+   background-clip: text;
+   color: transparent;
+   font-size: 50px;
+   text-align: center;
+}
+.about_me_det_box{
+    height: auto;
+    width: auto;
+    /*border: 2px solid pink;*/
+    text-align: center;
+}
+.basic_info_abt_me{
+    font-size: 21px;
+    color:#ccc7c7;
+}
+.boxes{
+    height: auto;
+    width: auto;
+    /*border: 2px solid white;*/
+    display: flex;
+    gap: 50px;
+}
+
+.skill_interest_cont{
+    height: auto;
+    width: auto;
+    /*border: 2px solid rgb(0, 140, 255);*/
+    display: flex;
+    margin-top: 17px;
+}
+
+.skills_cont{
+    height: auto;
+    width: 610px;
+    border-radius: 12px;
+    border: 2px solid white;
+    margin-left: 6%;
+    margin-top: 21px;
+    
+}
+.box-1{
+    height: auto;
+    width: 280px;
+    /*border: 2px solid rgb(0, 255, 234);*/
+
+}
+.box-2{
+    height: auto;
+    width: 280px;
+    /*border: 2px solid rgb(98, 255, 0);*/
+}
+
+#skills_title{
+    width: 151px;
+    height: 38px;
+    font-family: sans-serif;
+    background: linear-gradient(to right,#6cff52,#3ec5ff);
+    background-clip: text;
+    color: transparent;
+    font-size: 35px;
+    margin-left: 54px;
+    margin-bottom: 2px;
+    margin-top: 0;
+}
+
+i{
+   font-family: sans-serif;
+   background: linear-gradient(to right,#6cff52,#3ec5ff);
+   background-clip: text;
+   color: transparent; 
+}
+ul{
+    margin-top: 0px;
+    height: 200px;
+    width: 76%;
+    /*border: 2px solid red;*/
+    
+}
+ul li{
+    list-style: none;
+    margin-top: 35px;
+}
+
+li span{
+    font-size: 26px;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+/*services*/
+#serv_name{
+    width: auto;
+    height: 38px;
+    font-family: sans-serif;
+    background: linear-gradient(to right,#6cff52,#3ec5ff);
+    background-clip: text;
+    color: transparent;
+    font-size: 35px;
+    margin-left: 54px;
+    margin-bottom: 2px;
+    margin-top: 0;
+}
+.services_section{
+    height: auto;
+    width: 94%;
+    /*border: 2px solid orange;*/
+    margin: auto;
+    margin-top: 115px;
+}
+
+.services_title{
+    font-size: 71px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-weight: 600;
+}
+.web_serv_title{
+    font-size: 27px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+}
+.all_services_box{
+    height: 670px;
+    width: auto;
+    /*border: 2px solid red;*/
+    display: flex;
+    gap: 30px;
+}
+.service{
+    height: 600px;
+    width: 500px;
+    border: 3px solid #616161cc;
+    border-radius: 5px;
+    padding-top: 50px;
+}
+.web_desc{
+    color:#eceaea;
+    font-size: 18px;
+    height: auto;
+    text-align: left;
+    margin-left: 43px;
+    margin-top: 25px;
+}
+
+#service_image{
+    height: 301px;
+    width: 360px;
+    margin-top: 39px;
+}
+.img1{
+    background-image: url(web_designer_image.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: auto;
+}
+
+.img2{
+    background-image: url(web-develop-image.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: auto;
+}
+.img3{
+    background-image: url(graphics.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: auto;
+}
+
+/*For Animation purpose*/
+.hidden{
+    opacity: 0; 
+    transform: translateY(100px);
+    transition:0.6s ease;
+}
+.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/*Contact Section*/
+.Contact-section{
+    
+    width: 750px;
+    height: 798px;
+    /*border: 2px solid rgb(243, 39, 134);*/
+    margin: auto;
+    margin-top: 107px;
+}
+
+.contact_title{
+    font-size: 71px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-weight: 600;
+}
+
+.name_sec{
+    width: 600px;
+    height: auto;
+    /*border: 2px solid orange;*/
+    margin: auto;
+    border-radius: 10px;
+}
+
+.credential{
+    font-size: 30px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 580px;
+    height: 51px;
+    border-radius: 9px;
+    font-size: 18px;
+}
+
+.email_sec{
+    width: 600px;
+    height: auto;
+    /*border: 2px solid orange;*/
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 54px;
+}
+
+.Your_msg_sec{
+    width: 600px;
+    height: auto;
+    /*border: 2px solid orange;*/
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 54px;
+}
+
+/*for animations*/
+
+
+.hide{
+    opacity: 0;
+    transform: translateY(80px);
+    transition: 0.6s ease;
+    /*move the element 80px down and make it invisible*/
+}
+
+.show{
+    opacity: 1;
+    transform: translateY(0);
+
+    /*move the element upward back to its original position and display the element*/
+}
+
+.footer_cont{
+    width: 100%;
+    height: 250px;
+    background: #1e1e1ef0;
+    border: 2px solid white;
+}
+
+.particular_info_cont{
+    height: 250px;
+    width: 290px;
+    border: 2px solid red;
+    margin-left: 18%;
+    gap: 18px;
+}
+
+
+.address{
+    font-size: 17px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.phno{
+    font-size: 17px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+}
+.em-id{
+    font-size: 17px;
+    font-family: sans-serif;
+    background: linear-gradient(to right, #6cff52, #3ec5ff);
+    background-clip: text;
+    color: transparent;
+
+}
+
+
